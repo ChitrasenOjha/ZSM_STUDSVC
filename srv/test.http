@@ -3,7 +3,7 @@ Content-Type: application/json
 
 {
   "student": {
-    "studentID": "STU001",
+    "studentID": "STU004",
     "firstName": "Ravi",
     "lastName": "Kumar",
     "gender": "Male",
@@ -26,3 +26,31 @@ Content-Type: application/json
   }
 }
 
+
+### Delete Student
+
+POST http://localhost:4004/odata/v4/z-service-students/deleteStudent
+Content-Type: application/json
+
+{
+  "studentID": "STU003"
+}
+
+### Update Records
+
+POST http://localhost:4004/odata/v4/z-service-students/updateStudent
+Content-Type: application/json
+
+{
+  "student": {
+    "studentID": "STU004",
+    "firstName": "Test",
+    "lastName": "Test",
+    "email": "Chitrasen@gmail.com",
+    "phoneNumber": "9876543210",
+    "course": "BTech",
+    "class": "2nd Year",
+    "section": "A",
+    "city": "Hyderabad"
+  }
+}
